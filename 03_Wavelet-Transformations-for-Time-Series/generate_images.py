@@ -10,7 +10,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import pywt
-import signalplot
 from scipy.fft import fft, fftfreq
 
 logger = logging.getLogger(__name__)
@@ -19,8 +18,8 @@ logger = logging.getLogger(__name__)
 
 # Set random seeds
 
-# Tufte-style configuration
-signalplot.apply(font_family="serif")
+# Shared plot style
+plt.style.use(Path(__file__).resolve().parent.parent / "article.mplstyle")
 
 images_dir = Path("images")
 images_dir.mkdir(exist_ok=True)

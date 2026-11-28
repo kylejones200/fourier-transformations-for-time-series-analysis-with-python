@@ -5,6 +5,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from sktime.datasets import load_airline
 
+plt.style.use(Path(__file__).resolve().parent.parent / "article.mplstyle")
+
 def generate_synthetic_signal(time: np.ndarray, freq1: float, freq2: float, amplitude2: float=0.5) -> np.ndarray:
     """Generate synthetic signal with two frequencies."""
     return np.sin(2 * np.pi * freq1 * time) + amplitude2 * np.sin(2 * np.pi * freq2 * time)

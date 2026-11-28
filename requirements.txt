@@ -19,9 +19,7 @@ joblib==1.5.3
 kiwisolver==1.5.0
     # via matplotlib
 matplotlib==3.10.9
-    # via
-    #   fourier-transformations-for-time-series-an
-    #   signalplot
+    # via fourier-transformations-for-time-series-an
 numpy==2.3.5
     # via
     #   contourpy
@@ -63,8 +61,6 @@ pytz==2026.2
     # via pandas
 pywavelets==1.10.0
     # via fourier-transformations-for-time-series-an
-pyyaml==6.0.3
-    # via fourier-transformations-for-time-series-an
 scikit-base==0.13.2
     # via sktime
 scikit-learn==1.7.2
@@ -74,8 +70,6 @@ scipy==1.17.1
     #   fourier-transformations-for-time-series-an
     #   scikit-learn
     #   sktime
-signalplot==0.1.3
-    # via fourier-transformations-for-time-series-an
 six==1.17.0
     # via python-dateutil
 sktime==0.40.1

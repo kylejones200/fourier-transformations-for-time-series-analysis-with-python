@@ -8,11 +8,9 @@ dependencies = [
     "numpy>=2.3.5",
     "pandas>=2.3.3",
     "pytest>=9.0.3",
-    "pyyaml>=6.0.3",
     "scipy>=1.17.1",
     "sktime>=0.40.1",
     "PyWavelets>=1.6",
-    "signalplot>=0.1",
 ]
 
 [tool.pytest.ini_options]

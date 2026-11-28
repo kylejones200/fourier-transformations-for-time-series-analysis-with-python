@@ -14,28 +14,20 @@ Financial markets use Fourier analysis to detect trading cycles and seasonal pat
 
 Medium article: [Fourier Transformations for Time Series Analysis](https://medium.com/@kylejones_47003/fourier-transformations-for-time-series-analysis-with-python-635747d1a35e)
 
-## Project Structure
+## How to run
 
-```
-.
-├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # Fourier transform functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files (if needed)
-└── images/            # Generated plots and figures
+```bash
+uv sync
+uv run python fourier_transform_time_series.py
 ```
 
-## Configuration
+| Script | What it shows |
+|---|---|
+| `fourier_transform_time_series.py` | FFT of a two-sine synthetic signal, FFT of the airline passenger series, and threshold noise filtering; uses the helpers in `src/core.py` and writes PNGs to the working directory |
+| `2025-01-16_…-635747d1a35e.py` | Code from the article as published |
+| `03_Wavelet-Transformations-for-Time-Series/` | Companion wavelet scripts; they read `co2_OK.csv`, which is not bundled |
 
-Edit `config.yaml` to customize:
-- Synthetic signal parameters (frequencies, amplitudes)
-- Noise filtering threshold
-- Which analyses to run
+Plots use the shared matplotlib style in `article.mplstyle`.
 
 ## Caveats
 
