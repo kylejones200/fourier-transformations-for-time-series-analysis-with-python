@@ -5,7 +5,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import pywt
-import signalplot
 from scipy.fft import fft, fftfreq
 
 logger = logging.getLogger(__name__)
@@ -16,7 +15,7 @@ logger = logging.getLogger(__name__)
 
 
 # Set style
-signalplot.apply(font_family="serif")
+plt.style.use(Path(__file__).resolve().parents[2] / "article.mplstyle")
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 

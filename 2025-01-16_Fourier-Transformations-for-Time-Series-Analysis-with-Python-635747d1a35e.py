@@ -2,6 +2,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.fft import fft, ifft
 from sktime.datasets import load_airline
+from pathlib import Path
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 def plot_the_time_series() -> None:
